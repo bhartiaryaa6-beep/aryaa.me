@@ -1,3 +1,4 @@
 # aryaa.me
-this is my Git repository.
-author-Aryaa Bharti
+This is my Git repository.
+<br>
+Author-Aryaa Bharti
